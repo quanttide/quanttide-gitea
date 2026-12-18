@@ -1,0 +1,3 @@
+[submodule "apps/qtcloud-gitea"]
+	path = apps/qtcloud-gitea
+	url = https://github.com/quanttide/qtcloud-gitea.git

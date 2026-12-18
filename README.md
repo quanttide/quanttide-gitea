@@ -11,6 +11,10 @@
 
 ## 结构
 
+| 路径 | 仓库 | 说明 |
+|:--|:--|:--|
+| `apps/qtcloud-gitea` | [qtcloud-gitea](https://github.com/quanttide/qtcloud-gitea) | Gitea 适配的可部署应用 |
+
 其余随实现演进补充。
 
 ## 许可
